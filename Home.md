@@ -45,5 +45,5 @@ Highspeed CAN, Fault Tolerant CAN
 Возможно подключение по
 
 1. USB (требуется USB-host)
-2. Bluetooth (требуется Bluetooth) (запланировано)
+2. Bluetooth (требуется Bluetooth и HC-05 bluetooth receiver) (запланировано)
 3. Ethernet (требуется Ethernet или WiFi через промежуточный роутер) (запланировано)
