@@ -1,14 +1,17 @@
 CANreader - приложение для взаимодействия с сетью CAN. Аналог CanHacker.
 Для работы требуется CAN-адаптер.
 
+Обмен данными происходит по протоколу lawicel/CanHacker.
 
 Поддерживаемые протоколы и адаптеры
 
-## 1. lawicel/CanHacker
+## 1. CanHacker
 
 Требуется USB-host. Highspeed CAN
 
 Большой спектр похожих устройств.
+
+[Оригинальное устройство: Схемы, прошивки и др.](http://www.mictronics.de/projects/usb-can-bus/)
 
 ## 2. ELM327 (запланировано)
 
