@@ -11,6 +11,8 @@ CANreader - приложение для взаимодействия с сеть
 
 [![](http://www.vscom.de/images/420_larger.jpg)](http://www.vscom.de/vscom-usb-can.html)
 
+![](http://bmwtools.info/forum/uploads/monthly_07_2014/post-1623-0-57195500-1404411863.jpg)
+
 Требуется USB-host, бывают версии с UART-интерфейсом. Highspeed CAN
 
 Большой спектр похожих устройств.
