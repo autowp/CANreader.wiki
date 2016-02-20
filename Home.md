@@ -7,7 +7,11 @@ CANreader - приложение для взаимодействия с сеть
 
 ## 1. CanHacker
 
-Требуется USB-host. Highspeed CAN
+![](http://can.web-box.ru/_mod_files/ce_images/obschij.jpg)
+
+[![](http://www.vscom.de/images/420_larger.jpg)](http://www.vscom.de/vscom-usb-can.html)
+
+Требуется USB-host, бывают версии с UART-интерфейсом. Highspeed CAN
 
 Большой спектр похожих устройств.
 
