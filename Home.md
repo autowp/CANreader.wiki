@@ -6,16 +6,16 @@ CANreader - приложение для взаимодействия с сеть
 
 1. lawicel/CanHacker
 
-Требуется USB-host. Highspeed CAN
+   Требуется USB-host. Highspeed CAN
 
-Большой спектр похожих устройств.
+   Большой спектр похожих устройств.
 
 2. ELM327 (запланировано)
 
-Highspeed CAN
+   Highspeed CAN
 
-Требуется USB-host и [ELM327 USB](http://www.ebay.com/sch/i.html?&_nkw=ELM327+USB) 
-или Bluetooth и [ELM327 Bluetooth](http://www.ebay.com/sch/i.html?&_nkw=ELM327+bluetooth)
+   Требуется USB-host и [ELM327 USB](http://www.ebay.com/sch/i.html?&_nkw=ELM327+USB) 
+   или Bluetooth и [ELM327 Bluetooth](http://www.ebay.com/sch/i.html?&_nkw=ELM327+bluetooth)
 
 3. [Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoardUno) + [Seeed studio CAN-shield](http://www.seeedstudio.com/wiki/CAN-BUS_Shield)
 
