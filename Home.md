@@ -42,6 +42,8 @@ Highspeed CAN
 
 ## 4. [Arduino Nano](https://www.arduino.cc/en/Main/ArduinoBoardNano) + наш CAN-shield (запланировано)
 
+![](https://www.arduino.cc/en/uploads/Main/ArduinoNanoFront_3_sm.jpg)
+
 Highspeed CAN, Fault Tolerant CAN
 
 Прошивка для Arduino [Arduino CAN hacker firmware](https://github.com/autowp/can-usb)
