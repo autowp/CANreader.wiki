@@ -30,6 +30,7 @@ Highspeed CAN, Fault Tolerant CAN
 Прошивка для Arduino [Arduino CAN hacker firmware](https://github.com/autowp/can-usb)
 
 Возможно подключение по
+
 1. USB (требуется USB-host)
 2. Bluetooth (требуется Bluetooth) (запланировано)
 3. Ethernet (требуется Ethernet или WiFi через промежуточный роутер) (запланировано)
