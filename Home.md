@@ -24,6 +24,8 @@ Highspeed CAN
 
 ![](https://www.arduino.cc/en/uploads/Main/ArdGen_UNO.jpg)
 
+![](http://www.seeedstudio.com/wiki/images/d/de/Can_bus_shield_all.jpg)
+
 Highspeed CAN
 
 Прошивка для Arduino [Arduino CAN hacker firmware](https://github.com/autowp/can-usb)
