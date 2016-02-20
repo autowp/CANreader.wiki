@@ -21,6 +21,10 @@ CANreader - приложение для взаимодействия с сеть
 
 ## 2. ELM327 (запланировано)
 
+![](http://www.pichoststone.com/pic/nikingstore/EA/EA00026/n5/0.jpg)
+
+![](http://www.pichoststone.com/pic/nikingstore/EA/EA00025/n5/0.jpg)
+
 Highspeed CAN
 
 Требуется USB-host и [ELM327 USB](http://www.ebay.com/sch/i.html?&_nkw=ELM327+USB) 
