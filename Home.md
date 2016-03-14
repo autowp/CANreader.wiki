@@ -50,7 +50,7 @@ Highspeed CAN
 
 ![](https://www.arduino.cc/en/uploads/Main/ArduinoNanoFront_3_sm.jpg)
 
-Highspeed CAN, Fault Tolerant CAN
+[Highspeed CAN](/autowp/CANreader/wiki/CANreader-HS), [Fault Tolerant CAN](/autowp/CANreader/wiki/CANreader-FT)
 
 Прошивка для Arduino [Arduino CAN hacker firmware](https://github.com/autowp/can-usb)
 
