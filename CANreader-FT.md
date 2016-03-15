@@ -1,5 +1,3 @@
-# CANreader-FT
-
 Used with Fault Tolerant CAN (TJA1054, TJA1055)
 
 ## Hardware
