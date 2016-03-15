@@ -11,16 +11,11 @@ CANreader - приложение для взаимодействия с сеть
 
 Highspeed CAN
 
-## 2. ELM327 (planned)
+## 2. [ELM327](/autowp/CANreader/wiki/ELM327) (planned)
 
 ![](http://www.pichoststone.com/pic/nikingstore/EA/EA00026/n5/0.jpg)
 
-![](http://www.pichoststone.com/pic/nikingstore/EA/EA00025/n5/0.jpg)
-
 Highspeed CAN
-
-Требуется USB-host и [ELM327 USB](http://www.ebay.com/sch/i.html?&_nkw=ELM327+USB) 
-или Bluetooth и [ELM327 Bluetooth](http://www.ebay.com/sch/i.html?&_nkw=ELM327+bluetooth)
 
 ## 3. [Arduino UNO / Genuino UNO](https://www.arduino.cc/en/Main/ArduinoBoardUno) + [Seeed studio CAN-shield](http://www.seeedstudio.com/wiki/CAN-BUS_Shield)
 
