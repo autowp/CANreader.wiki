@@ -20,12 +20,12 @@ Used with Fault Tolerant CAN (TJA1054, TJA1055)
 
 Can be connected with
 
-### CanHacker
+### CanHacker (windows)
 
 1. USB
 2. Bluetooth (via [HC-05 bluetooth receiver](http://www.ebay.com/sch/i.html?_nkw=HC-05%20bluetooth)) (planned)
 
-### CANreader
+### CANreader (android)
 
 1. USB (USB-host required)
 2. Bluetooth (via [HC-05 bluetooth receiver](http://www.ebay.com/sch/i.html?_nkw=HC-05%20bluetooth)) (planned)
