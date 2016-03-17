@@ -33,7 +33,7 @@ Highspeed CAN
 2. Bluetooth (требуется Bluetooth и [HC-05 bluetooth receiver](http://www.ebay.com/sch/i.html?_nkw=HC-05%20bluetooth)) (запланировано)
 3. Ethernet (требуется Ethernet и [ethernet shield W5100](http://www.ebay.com/sch/i.html?_nkw=arduino+uno+ethernet+shield+W5100)) (запланировано)
 
-## 4. [Arduino Nano](https://www.arduino.cc/en/Main/ArduinoBoardNano) + [CANreader-FT](/autowp/CANreader/wiki/CANreader-FT) or [CANreader-HS](/autowp/CANreader/wiki/CANreader-HS)
+## 4. [Arduino Nano v3.0](https://www.arduino.cc/en/Main/ArduinoBoardNano) + [CANreader-FT](/autowp/CANreader/wiki/CANreader-FT) or [CANreader-HS](/autowp/CANreader/wiki/CANreader-HS)
 
 ![](https://www.arduino.cc/en/uploads/Main/ArduinoNanoFront_3_sm.jpg)
 
