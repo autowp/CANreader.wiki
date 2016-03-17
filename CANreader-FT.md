@@ -48,5 +48,5 @@ R2, R3     1K            R-EU_R0805      R0805        RESISTOR, European symbol
 R4, R5     5,6K          R-EU_R0805      R0805        RESISTOR, European symbol
 U1                       MCP2515         SO18-1
 U2                       TJA1055T        SO-14W
-J1                       JUMPER
+J1                       JUMPER                       CS selector
 ```
