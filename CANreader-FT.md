@@ -1,7 +1,7 @@
-Used with Fault Tolerant CAN (TJA1054, TJA1055)
-
 ![](https://dl.dropboxusercontent.com/u/71177288/CANreader/ft-top.png)
 ![](https://dl.dropboxusercontent.com/u/71177288/CANreader/ft-bottom.png)
+
+Used with Fault Tolerant CAN (TJA1054, TJA1055)
 
 ## Hardware
 
