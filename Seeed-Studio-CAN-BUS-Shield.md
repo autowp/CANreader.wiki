@@ -1,4 +1,4 @@
-## 3. [Arduino UNO / Genuino UNO](https://www.arduino.cc/en/Main/ArduinoBoardUno) + [Seeed studio CAN-shield](http://www.seeedstudio.com/wiki/CAN-BUS_Shield)
+## [Arduino UNO / Genuino UNO](https://www.arduino.cc/en/Main/ArduinoBoardUno) + [Seeed studio CAN-shield](http://www.seeedstudio.com/wiki/CAN-BUS_Shield)
 
 ![](https://www.arduino.cc/en/uploads/Main/ArdGen_UNO.jpg)
 
