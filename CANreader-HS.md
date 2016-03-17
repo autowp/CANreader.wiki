@@ -46,5 +46,6 @@ R1, R6   10K        R-EU_R0805       R0805            RESISTOR, European symbol
 R2       120        R-EU_R0805       R0805            RESISTOR, European symbol
 U1                  MCP2515          SO18-1
 U2                  MCP2551-I/SN     SOIC8-1.27-5X4MM
-J1, J2              JUMPER
+J1                  JUMPER                            CS selector
+J2                  JUMPER                            CAN terminal resistor switch
 ```
