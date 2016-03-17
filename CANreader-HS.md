@@ -1,3 +1,6 @@
+![](https://dl.dropboxusercontent.com/u/71177288/CANreader/hs-top.png)
+![](https://dl.dropboxusercontent.com/u/71177288/CANreader/hs-bottom.png)
+
 Used with Highspeed CAN
 
 ## Hardware
