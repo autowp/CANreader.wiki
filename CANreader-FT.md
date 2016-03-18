@@ -49,7 +49,7 @@ Q1         16MHz         CRYSTALHC49S    HC49S        CRYSTAL
 R1         10K           R-EU_R0805      R0805        RESISTOR, European symbol
 R2, R3     1K            R-EU_R0805      R0805        RESISTOR, European symbol
 R4, R5     5,6K          R-EU_R0805      R0805        RESISTOR, European symbol
-U1                       MCP2515         SO18-1
-U2                       TJA1055T        SO-14W
+U1                       MCP2515         SOIC18W
+U2                       TJA1055T        SOIC14
 J1                       JUMPER                       CS selector
 ```
