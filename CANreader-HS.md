@@ -37,7 +37,7 @@ Can be connected with
 ```
 Part     Value      Device           Package          Description
 C1, C2   22pF       C-EUC0805        C0805            CAPACITOR, European symbol
-C3, C4   100nF      C-EUC0805        C0805            CAPACITOR, European symbol
+C3, C4   0.1mF      C-EUC0805        C0805            CAPACITOR, European symbol
 C6       22uF 25V   CPOL-EUSMCC      SMC_C            POLARIZED CAPACITOR, European symbol
 D1       S1M        S1M              SMA
 JP1, JP2            PINHD-1X15       1X15             PIN HEADER
