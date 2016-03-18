@@ -1,1 +1,1 @@
->= 4.0.2
+Minimum Android version is 4.0.2
