@@ -37,5 +37,3 @@ Highspeed CAN
 2. Bluetooth (требуется Bluetooth и [HC-05 bluetooth receiver](http://www.ebay.com/sch/i.html?_nkw=HC-05%20bluetooth)) (запланировано)
 3. Ethernet (требуется Ethernet и [arduino nano ethernet shield ENC28J60](http://www.ebay.com/sch/i.html?_nkw=arduino+nano+ENC28J60)) (запланировано)
 
-## Подключение к can-шине в автомобиле
-Подключение осуществляется параллельно существующим узлам сети CAN-устройств, точки подключения определяются по электрической схеме конкретного автомобиля. Так-же перед подключением необходимо установить какому стандарту соответствует can-сеть и на какой скорости производится обмен данными.
